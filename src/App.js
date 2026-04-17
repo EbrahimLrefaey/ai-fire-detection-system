@@ -1,25 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import Navbar from './Home/Navbar'; 
+import Header from './Home/Header'; 
+function App () { // كود جافا اسكريبت عادي
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+  return( 
+      //  تكتب جواه كود الجي اس اكس اللي بيترجمه البابل لجافا اسكريبت
+      // بيكون شكل كود الجي اس اكس زي الاتش تي ام ال
+    
+      
+      // الديف عموما حاويه يتم تنظيم العناصر بداخلها وليس لها وظيفه مثل الفنكشن 
+      //البابل بيحتاج تاجه واحده يتكلم معاهازي الديف 
+      <div style={{backgroundColor: '#122039'}}>  
+      <Navbar />
+      <Header />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App; // لازم نصدر الفنكشن دي عشان نقدر نستخدمها في مكان تاني زي الاندكس
